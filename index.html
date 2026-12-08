@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="76 Karteikarten zu den Lernzielen der Geschichtsprüfung: Welt um 1500, Entdeckungsfahrten, Buchdruck, spanische Expansion und Hexenverfolgung.">
+  <title>Geschichte verstehen · Karteikarten</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="karten.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Lernbereich</a>
+  <header>
+    <div class="wrap masthead"><a class="brand" href="./" aria-label="Geschichte verstehen – Startseite"><span class="mark" aria-hidden="true">G.</span> GESCHICHTE VERSTEHEN</a><span class="pill">Prüfung 2 · um 1500 & Frühe Neuzeit</span></div>
+    <div class="wrap intro"><p class="eyebrow">DEIN LERNSET</p><h1>Fragen stellen.<br>Zusammenhänge verstehen.</h1><p>Erst selbst antworten, dann aufdecken und einschätzen.<br>76 Karten, genau auf die vorgegebenen Lernziele abgestimmt.</p></div>
+  </header>
+  <main class="wrap" id="inhalt">
+    <section class="overview" aria-label="Dein Lernstand"><div><strong id="known">0</strong><span>von 76 als sicher markiert</span></div><div class="track" id="progress" role="progressbar" aria-label="Als sicher markierte Karten" aria-valuemin="0" aria-valuemax="76" aria-valuenow="0"><span id="progress-fill"></span></div><span id="storage-note">Lernstand wird nur in diesem Browser gespeichert.</span></section>
+    <div class="toolbar"><div class="tabs" role="group" aria-label="Ansicht"><button id="learn-tab" class="selected" aria-pressed="true">Lernen</button><button id="list-tab" aria-pressed="false">Alle Karten</button><button id="goals-tab" aria-pressed="false">Lernziele</button></div><a class="export" href="data/anki.tsv" download>Anki-Import herunterladen</a></div>
+    <section class="filters" aria-label="Karten filtern">
+      <label>Thema<select id="topic"><option value="all">Alle Themen</option></select></label>
+      <label>Lernziel<select id="goal"><option value="all">Alle Lernziele</option></select></label>
+      <label>Lernstand<select id="state"><option value="all">Alle Karten</option><option value="new">Noch nicht bewertet</option><option value="practice">Weiter üben</option><option value="known">Sicher</option></select></label>
+      <label class="search">Suchen<input id="search" type="search" placeholder="Begriff oder Frage …" autocomplete="off"></label>
+    </section>
+    <div class="sectionline"><p id="result-count" role="status"></p><div id="deck-tools"><button class="quiet" id="shuffle">Mischen</button></div></div>
+    <section id="learn-view" aria-label="Karteikarte">
+      <article class="flashcard" id="flashcard" aria-labelledby="question">
+        <div class="card-top"><span class="topic-tag" id="card-topic"></span><span id="card-position"></span></div>
+        <p class="card-meta" id="card-meta"></p><h2 id="question"></h2><p class="goal-caption" id="card-goal"></p>
+        <div id="answer" hidden><p class="eyebrow answer-label">MÖGLICHE ANTWORT</p><ul id="answer-list"></ul><aside id="card-note" class="source-note" hidden></aside><p id="card-source" class="source"></p></div>
+        <div id="reveal-area"><p class="self-hint">Formuliere deine Antwort laut oder in Stichworten.</p><button id="reveal" class="primary" aria-expanded="false" aria-controls="answer">Antwort aufdecken <kbd>Leertaste</kbd></button></div>
+        <div id="rating" hidden><p>Wie gut konntest du die Frage beantworten?</p><div class="ratings"><button data-rate="again"><span>1</span> Noch einmal</button><button data-rate="unsure"><span>2</span> Fast gewusst</button><button data-rate="known"><span>3</span> Sicher gewusst</button></div></div>
+      </article>
+      <nav class="card-nav" aria-label="Karten wechseln"><button id="previous">Zurück</button><span>Leertaste: aufdecken · 1 / 2 / 3: einschätzen</span><button id="next">Weiter</button></nav>
+    </section>
+    <section id="list-view" aria-label="Kartenübersicht" hidden></section>
+    <section id="goals-view" aria-label="Lernzielübersicht" hidden></section>
+    <section class="empty" id="empty" hidden><h2>Hier sind gerade keine Karten.</h2><p>Ändere die Filter oder starte wieder mit allen Karten.</p><button id="clear-filters" class="primary">Filter zurücksetzen</button></section>
+    <details class="about"><summary>Grundlage, Quellen und Lernhinweise</summary><p>Grundlage sind das sechsseitige Lerndossier und die beiden Lernzielblätter. 19 fachliche Lernziele plus die übergreifende Quellenmethode sind abgedeckt. Die Antworten sind Lernhilfen und mögliche Formulierungen.</p><p>Die Originalkarte von 1493, T18 und weitere Originalquellen sind im übergebenen Dossier nicht enthalten. Entsprechende Karten stützen sich auf dessen Zusammenfassungen und markieren die Grenzen. Nutze für Bildbeschreibungen und genaue Textbelege zusätzlich deine Unterrichtsvorlagen. Es wurden keine historischen Quellenauszüge oder Abbildungen nachgebildet.</p><p>Bei der Verfolgung beschuldigte Menschen werden nicht als tatsächlich der Hexerei schuldig dargestellt. Anschuldigungen, Quellenbehauptungen und historische Einordnung bleiben getrennt.</p><p>Die Lernzielblätter weisen darauf hin, dass die Ziele nicht abschliessend sind. Dieses Set konzentriert sich bewusst auf die von dir angegebenen Ziele; zusätzliche Dossier-Themen werden nicht als eigene Lernziele abgefragt.</p><p>«Sicher» ist deine Selbsteinschätzung. «Weiter üben» umfasst «Noch einmal» und «Fast gewusst». Es gibt keinen automatischen Wiederholungsplan. Browserdaten können gelöscht werden; zwischen Geräten wird nichts synchronisiert.</p><button id="reset" class="quiet danger">Gespeicherten Lernstand löschen</button></details>
+    <footer><p>Ein Gedanke pro Karte. Die Zusammenhänge machst du.</p><div><a href="data/karten.json" download>Kartendaten (JSON)</a><a href="README.md">Anleitung & GitHub Pages</a><button id="print" class="quiet">Karten drucken</button></div></footer>
+  </main>
+  <noscript><p class="wrap">Für die Lernansicht wird JavaScript benötigt. Die Karten sind auch als <a href="data/anki.tsv">Anki-Importdatei</a> und <a href="data/karten.json">JSON-Datei</a> verfügbar.</p></noscript>
+</body>
+</html>
